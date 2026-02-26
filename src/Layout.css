@@ -1,0 +1,44 @@
+nav {
+  background: linear-gradient(135deg, #1269a3 0%, #1d69c0 100%);
+  padding: 1.5rem;
+  margin: 0;
+  box-shadow: 0 4px 12px rgba(91, 118, 238, 0.15);
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 0.75rem 1.5rem;
+  margin: 0 0.5rem;
+  display: inline-block;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+main {
+  min-height: calc(100vh - 200px);
+  padding: 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  nav a {
+    width: 100%;
+    text-align: center;
+  }
+}
